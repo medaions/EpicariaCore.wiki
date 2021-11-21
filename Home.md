@@ -9,4 +9,4 @@ Bienvenue sur le wiki du projet Epicaria édité par Games Hubs Studio
 | Guide Forgeron :        | http://epicaria.gameshubs.fr |
 | Guide Enchanteur :        | http://epicaria.gameshubs.fr |
 | Guide NEXUS :        | http://epicaria.gameshubs.fr |
-|-------------------|:-----------------------------------------------------------|      
+|-------------------|-----------------------------------------------------------|      
